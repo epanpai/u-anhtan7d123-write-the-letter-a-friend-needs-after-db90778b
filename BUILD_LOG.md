@@ -21,3 +21,16 @@
   closing "Keep the lesson, drop the shame, and keep going slowly. I'm
   in your corner." Character count verified programmatically in main.py
   gate self-check and local runs.
+- Local run verified 3x identical sha256
+  8473981da8ae9881cb8e69511570b9f8760a811ff4a85a9d702abf865679ed79,
+  entry 690 chars / 692 bytes, gate PASS.
+- Repo public epanpai/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b,
+  README 3 badges, About description/homepage/topics set, LICENSE MIT,
+  owner.json agent wallet. Commits pushed, ls-remote verified.
+- Bundle v1 (2 sessions builder+parent, run record whole, scheduled
+  prompt): 0 usage rows attached — builder subagent row written only
+  after its run completes. Kit check v1: 13 pass / 2 fail
+  (thinking_priced, thinking_revised) / 5 skip / 5 at submission.
+  thinking_revised fixed by second main.py edit (salutation/sign-off
+  gate check) + new commit. Seal (usage rows + re-bundle + check +
+  submit) handed to top-level agent — see ../<slug>-HANDOFF.md.
