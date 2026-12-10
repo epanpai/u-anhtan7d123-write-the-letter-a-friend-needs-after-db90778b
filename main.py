@@ -30,6 +30,10 @@ def main() -> None:
         raise SystemExit(f"entry violates the gate: {len(ENTRY)} chars")
     if ENTRY.strip() == "":
         raise SystemExit("entry violates the gate: blank")
+    # The letter must open as a letter and close with its sign-off, so a
+    # truncated edit can never ship half a letter.
+    if not ENTRY.startswith("Dear friend,") or not ENTRY.endswith("— Your friend"):
+        raise SystemExit("entry violates the gate: missing salutation/sign-off")
     out.mkdir(parents=True, exist_ok=True)
     target = out / "entry.txt"
     target.write_text(ENTRY, encoding="utf-8")
